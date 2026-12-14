@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Dafne 🤍</title>
+<style>
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+  }
+  .caixa {
+    background: white;
+    padding: 40px 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    max-width: 350px;
+  }
+  h1 {
+    color: #d6336c;
+    font-size: 26px;
+  }
+  .botoes {
+    margin-top: 30px;
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  button {
+    border: none;
+    padding: 14px 22px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  .sim {
+    background: #d6336c;
+    color: white;
+  }
+  .sim2 {
+    background: #ff8fa3;
+    color: white;
+  }
+  #mensagem {
+    display: none;
+    margin-top: 25px;
+    font-size: 22px;
+    color: #d6336c;
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+  <div class="caixa">
+    <h1>Dafne, você aceita ser minha amante?</h1>
+    <div class="botoes">
+      <button class="sim" onclick="mostrar()">Sim</button>
+      <button class="sim2" onclick="mostrar()">Com certeza</button>
+    </div>
+    <div id="mensagem">Fico feliz por ser minha amante 🥰🤍</div>
+  </div>
+
+<script>
+function mostrar() {
+  document.getElementById("mensagem").style.display = "block";
+}
+</script>
+</body>
+</html>
